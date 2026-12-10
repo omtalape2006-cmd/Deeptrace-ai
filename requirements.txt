@@ -1,3 +1,33 @@
--r requirements-review-cpu.txt
--r requirements-prototype.txt
--r requirements-image.txt
+# Consolidated CPU environment for DeepTrace AI (Python 3.12 on Linux tested).
+# Install: pip install -r requirements.txt && pip install --no-build-isolation --no-deps -e .
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Core preprocessing and tests
+numpy==1.26.4
+opencv-python==4.6.0.66
+pytest==7.4.4
+
+# CPU PyTorch and image vision stack
+torch==2.5.1+cpu
+torchvision==0.20.1+cpu
+Pillow==11.3.0
+
+# Streamlit Studio and UI dependencies
+streamlit==1.41.1
+graphviz==0.20.3
+pyarrow==19.0.1
+
+# Pinned runtime/packaging dependencies from verified CPU profile
+filelock==3.32.3
+fsspec==2026.7.0
+networkx==3.6.1
+sympy==1.13.1
+mpmath==1.3.0
+typing_extensions==4.10.0
+Jinja2==3.1.2
+MarkupSafe==2.1.5
+iniconfig==1.1.1
+packaging==24.0
+pluggy==1.4.0
+setuptools==68.1.2
+wheel==0.42.0

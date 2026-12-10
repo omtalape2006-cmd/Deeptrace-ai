@@ -1,4 +1,0 @@
-# Portable installation ranges; tested system versions are recorded separately.
-numpy>=1.24,<2
-opencv-python>=4.6,<5
-pytest>=7,<9
