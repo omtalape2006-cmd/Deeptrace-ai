@@ -1,0 +1,16 @@
+{
+  "architecture": "transfer_video_cnn_v1",
+  "epochs": 100,
+  "patience": 16,
+  "batch_size": 8,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.01,
+  "threads": 4,
+  "workers": 0,
+  "max_seconds": 420,
+  "max_train_samples": 100,
+  "checkpoint_every": 4,
+  "seed": 42,
+  "selection": "balanced",
+  "device": "cpu"
+}

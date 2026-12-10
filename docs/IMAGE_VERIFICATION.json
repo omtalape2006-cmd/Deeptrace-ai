@@ -1,0 +1,228 @@
+{
+  "date": "2026-11-02",
+  "stage": "trained_limited_pilot_not_sufficiently_validated",
+  "test_suite": {
+    "command": "env -u PYTHONPATH PYTHONDONTWRITEBYTECODE=1 .venv-review/bin/python -m pytest -q -p no:cacheprovider",
+    "passed": 91,
+    "existing_video": 69,
+    "image": 22,
+    "elapsed_seconds": 29.62
+  },
+  "dataset": {
+    "source": "https://huggingface.co/datasets/saberzl/SID_Set",
+    "representation": "publisher JPEG preview derivatives",
+    "total": 90,
+    "train": 54,
+    "validation": 18,
+    "local_test": 18,
+    "uncertain_source_identity_records": 90,
+    "excluded": 0,
+    "detected_near_duplicate_pairs": 0
+  },
+  "benchmark": {
+    "steps": 3,
+    "images": 6,
+    "initialization_seconds": 0.8696603419957682,
+    "step_seconds": [
+      0.0907806279938086,
+      0.06083697600115556,
+      0.06328026199480519
+    ],
+    "images_per_second": 27.920240028282283,
+    "peak_rss_mb": 553.609375,
+    "threads": 2,
+    "batch_size": 2,
+    "note": "Actual optimization steps; benchmark weights discarded, not a detector checkpoint."
+  },
+  "training": {
+    "status": "trained_limited_pilot",
+    "architecture": "image_efficientnet_b0_v1",
+    "kind": "research",
+    "best_epoch": 5,
+    "epochs_completed": 5,
+    "validation_metrics": {
+      "count": 18,
+      "accuracy": 0.3888888888888889,
+      "balanced_accuracy": 0.38888888888888884,
+      "macro_f1": 0.3761904761904762,
+      "log_loss": 0.9608738195799518,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          5
+        ],
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          3
+        ]
+      ],
+      "confusion_order": [
+        "REAL",
+        "AI_GENERATED",
+        "MANIPULATED"
+      ],
+      "per_class": {
+        "REAL": {
+          "precision": 0.25,
+          "recall": 0.16666666666666666,
+          "f1": 0.2,
+          "support": 6
+        },
+        "AI_GENERATED": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "support": 6
+        },
+        "MANIPULATED": {
+          "precision": 0.375,
+          "recall": 0.5,
+          "f1": 0.42857142857142855,
+          "support": 6
+        }
+      }
+    },
+    "test_used_for_selection": false,
+    "elapsed_seconds": 26.031965097005013,
+    "process_peak_rss_mb": 553.609375,
+    "checkpoint": "/home/om/Downloads/deeptrace/outputs/image/sid-pilot/checkpoints/best.pt",
+    "limitations": "Experimental small-data image classifier; not sufficiently validated for reliable deepfake detection. Probabilities are uncalibrated; do not treat predictions as proof."
+  },
+  "local_test": {
+    "split": "test",
+    "metrics": {
+      "count": 18,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.49300699300699297,
+      "log_loss": 0.9066127536569808,
+      "confusion_matrix": [
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "confusion_order": [
+        "REAL",
+        "AI_GENERATED",
+        "MANIPULATED"
+      ],
+      "per_class": {
+        "REAL": {
+          "precision": 0.4,
+          "recall": 0.3333333333333333,
+          "f1": 0.3636363636363636,
+          "support": 6
+        },
+        "AI_GENERATED": {
+          "precision": 0.5714285714285714,
+          "recall": 0.6666666666666666,
+          "f1": 0.6153846153846153,
+          "support": 6
+        },
+        "MANIPULATED": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "support": 6
+        }
+      }
+    },
+    "limitations": "Experimental small-data image classifier; not sufficiently validated for reliable deepfake detection. Probabilities are uncalibrated; do not treat predictions as proof.",
+    "bundle_id": "d3bcf8ca849a0b9f71ceb58501ff8c2702f4a72ae77e43c56e4def229b4332a8"
+  },
+  "browser": {
+    "status": "passed",
+    "checks": [
+      "Streamlit health",
+      "real browser image upload",
+      "trained model inference",
+      "three-class table rendered",
+      "original/crop/heatmap/overlay",
+      "limited-validation warning",
+      "corrupt image rejected and previous result hidden",
+      "switch to video",
+      "actual video upload/preprocessing (16 frames)"
+    ],
+    "image_sha256": "6eaf7b016d556e5e1e9d8b0e3fa94dbfeacea0b04f3e234a180597ccf3cd4a7b"
+  },
+  "video_preservation": {
+    "changed_original_python_modules": [
+      "src/deeptrace/dashboard.py",
+      "src/deeptrace/image/__init__.py"
+    ],
+    "all_9_original_video_checkpoints_unchanged_and_loadable": true,
+    "checkpoints": [
+      "outputs/sdfvd2-baseline-run/checkpoints/best.pt",
+      "outputs/sdfvd2-hybrid-pilot/checkpoints/best.pt",
+      "outputs/my-review/training/checkpoints/best.pt",
+      "outputs/cli-fixture-training/checkpoints/best.pt",
+      "outputs/review-checkpoint-ready/training/checkpoints/best.pt",
+      "outputs/review-checkpoint-final/training/checkpoints/best.pt",
+      "outputs/review-checkpoint-20261009/training/checkpoints/best.pt",
+      "outputs/trained-meso4/checkpoints/best.pt",
+      "outputs/sdfvd2-hybrid-letterbox-run/checkpoints/best.pt"
+    ],
+    "image_absent_from_video_registry": true,
+    "meso_video_result": {
+      "status": "predicted",
+      "kind": "research",
+      "architecture": "meso4",
+      "class": "real",
+      "score": 0.010499647818505764,
+      "threshold": 0.5,
+      "score_meaning": "sigmoid model output for fake; uncalibrated",
+      "checkpoint_sha256": "08422d5f45bfff76128c66cc3c0531ac74b1efd7316a01e0a0a6c4f88cd19fa4",
+      "source_sha256": "a22fefb4bb3492383a7b3372c66732c54ece03bad09c0df399b99828462c785e",
+      "valid_frames": 2,
+      "explanation": {
+        "method": "Grad-CAM",
+        "target": "video-level fake logit",
+        "layer": "Conv2d",
+        "logit": -4.545858383178711,
+        "frames": [
+          {
+            "image": "gradcam_00.png",
+            "valid_frame_position": 0,
+            "frame_index": 25,
+            "importance": 1.0
+          },
+          {
+            "image": "gradcam_01.png",
+            "valid_frame_position": 1,
+            "frame_index": 75,
+            "importance": 0.7399564385414124
+          }
+        ],
+        "caveat": "Heatmaps show where the model's gradient signal is concentrated; they are not proof of manipulation location."
+      }
+    },
+    "backup": "/home/om/Downloads/deeptrace-before-image-20261102-133536"
+  },
+  "dependencies": "pip check: No broken requirements found.",
+  "checkpoint": "outputs/image/sid-pilot/checkpoints/best.pt",
+  "checkpoint_sha256": "d79ace5f11a366fe07800b1f2ff1545dab5d4fb5972923bb5252c1bf687845b3",
+  "remaining_blockers": [
+    "Insufficient representative original-image data and source/donor/identity relationships for credible detector validation.",
+    "Pilot accuracy is only 50% on 18 local holdout images.",
+    "No official SID test set, cross-domain evaluation, calibration or robust-generalization evidence."
+  ]
+}

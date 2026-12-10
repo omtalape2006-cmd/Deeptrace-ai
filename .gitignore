@@ -1,0 +1,53 @@
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.keras
+
+# Datasets and training artifacts
+/data/
+datasets/
+checkpoints/
+runs/
+wandb/
+mlruns/
+
+# Generated output and build artifacts
+outputs/
+build/
+dist/
+
+# Local review media derived from dataset frames
+/demo/videos/
+
+# Large recordings
+*.mp4
+*.mov
+*.mkv
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store

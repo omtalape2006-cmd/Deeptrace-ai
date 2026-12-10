@@ -1,0 +1,186 @@
+{
+  "before-backup": [
+    {
+      "split": "train",
+      "video_id": "fixture_03_0",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "train",
+      "video_id": "fixture_03_1",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "train",
+      "video_id": "fixture_04_0",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "train",
+      "video_id": "fixture_04_1",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "train",
+      "video_id": "fixture_06_0",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "train",
+      "video_id": "fixture_06_1",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "train",
+      "video_id": "fixture_07_0",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "train",
+      "video_id": "fixture_07_1",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "train",
+      "video_id": "fixture_08_0",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "train",
+      "video_id": "fixture_08_1",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "validation",
+      "video_id": "fixture_02_0",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "validation",
+      "video_id": "fixture_02_1",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "validation",
+      "video_id": "fixture_05_0",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "validation",
+      "video_id": "fixture_05_1",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "test",
+      "video_id": "fixture_00_0",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "test",
+      "video_id": "fixture_00_1",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "test",
+      "video_id": "fixture_01_0",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "test",
+      "video_id": "fixture_01_1",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    }
+  ],
+  "after": [
+    {
+      "split": "train",
+      "video_id": "fixture_03_0",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "train",
+      "video_id": "fixture_03_1",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "train",
+      "video_id": "fixture_04_0",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "train",
+      "video_id": "fixture_04_1",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "train",
+      "video_id": "fixture_06_0",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "train",
+      "video_id": "fixture_06_1",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "train",
+      "video_id": "fixture_07_0",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "train",
+      "video_id": "fixture_07_1",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "train",
+      "video_id": "fixture_08_0",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "train",
+      "video_id": "fixture_08_1",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "validation",
+      "video_id": "fixture_02_0",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "validation",
+      "video_id": "fixture_02_1",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "validation",
+      "video_id": "fixture_05_0",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "validation",
+      "video_id": "fixture_05_1",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "test",
+      "video_id": "fixture_00_0",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "test",
+      "video_id": "fixture_00_1",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "test",
+      "video_id": "fixture_01_0",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    },
+    {
+      "split": "test",
+      "video_id": "fixture_01_1",
+      "error": "Prepared artifacts changed; prepare a new dataset bundle"
+    }
+  ]
+}

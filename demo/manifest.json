@@ -1,0 +1,39 @@
+{
+  "checkpoint": "outputs/video-retraining/frame-42/checkpoints/best.pt",
+  "checkpoint_sha256": "0cd45e6044045d03e311ed930a5d3738820e6db50a6cc59733ea3ac7b0d162a7",
+  "threshold": 0.48462143540382385,
+  "examples": [
+    {
+      "file": "videos/real_v5.avi",
+      "label": "REAL",
+      "role": "Primary",
+      "source_id": "real_v5",
+      "sha256": "8b83679ff5811c2bc5d677920e76e10659866b1311dc86dd12edd8135f76a4f4",
+      "verified_fake_score": 0.4844042658805847
+    },
+    {
+      "file": "videos/fake_vs36.avi",
+      "label": "FAKE",
+      "role": "Primary",
+      "source_id": "fake_vs36",
+      "sha256": "e7004c83f27356e6c3ddcdfd1e5878217532890bf1330f88601d5de865205308",
+      "verified_fake_score": 0.4848378300666809
+    },
+    {
+      "file": "videos/real_v3.avi",
+      "label": "REAL",
+      "role": "Backup",
+      "source_id": "real_v3",
+      "sha256": "82301146268c66bbd6e1aaa56d5fa882f89765c2d1a138e894a7d6cd33bdee6c",
+      "verified_fake_score": 0.4845324754714966
+    },
+    {
+      "file": "videos/fake_vs2.avi",
+      "label": "FAKE",
+      "role": "Backup",
+      "source_id": "fake_vs2",
+      "sha256": "86ce7c830029bb7129dcec17350ba5d409614c06570f7608e09790ed72d78a50",
+      "verified_fake_score": 0.4847494661808014
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "Video": {
+    "checkpoint": "outputs/finalization/video-frame/checkpoints/best.pt",
+    "sha256": "c5d745a9b9a4481dea5cccc039573cedf8c357deb6a9b8fcd940e9db3a1fc48a",
+    "evaluation_note": "Pilot holdout: this checkpoint missed all 11 fake clips at the default threshold."
+  },
+  "Image": {
+    "checkpoint": "outputs/finalization/image-cached/checkpoints/best.pt",
+    "sha256": "fcc590f75dab68caee1b336127099d4c2f78b212f7da95d928abc18fa4e0f40d",
+    "evaluation_note": "Pilot holdout: 9 of 18 images classified correctly. Source and identity relationships were unavailable."
+  }
+}

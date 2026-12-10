@@ -1,0 +1,2 @@
+env -u PYTHONPATH PYTHONDONTWRITEBYTECODE=1 .venv-review/bin/python -m pytest -q -p no:cacheprovider
+69 passed in 30.99s

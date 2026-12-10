@@ -1,0 +1,8 @@
+{
+  "kind": "research",
+  "dataset": "REPLACE_WITH_DATASET_NAME",
+  "source_url": "REPLACE_WITH_OFFICIAL_SOURCE",
+  "license": "REPLACE_WITH_VERIFIED_TERMS",
+  "labels_verified": false,
+  "annotation_policy": "REPLACE_WITH_LABEL_EVIDENCE_AND_GROUP_MAPPING"
+}

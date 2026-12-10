@@ -1,0 +1,4 @@
+# Install after requirements-review-cpu.txt, or use pip install -e '.[ml,ui,dev]'.
+streamlit==1.41.1
+graphviz==0.20.3
+pyarrow==19.0.1

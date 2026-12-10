@@ -1,0 +1,15 @@
+{
+  "epochs": 5,
+  "batch_size": 4,
+  "learning_rate": 0.0003,
+  "patience": 3,
+  "threads": 2,
+  "workers": 0,
+  "max_seconds": 180,
+  "max_train_samples": 100,
+  "checkpoint_every": 1,
+  "freeze_backbone": true,
+  "initialization": "imagenet",
+  "cache_features": false,
+  "fine_tune_last_block": true
+}

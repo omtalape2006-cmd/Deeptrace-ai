@@ -1,0 +1,213 @@
+{
+  "project": "DeepTrace AI",
+  "updated": "2026-10-09",
+  "checkpoint": "interactive_local_prototype_verified_research_inference_blocked",
+  "phases": [
+    {
+      "phase": 1,
+      "status": "complete",
+      "completed_features": [
+        "video inspection",
+        "chronological frame extraction",
+        "resize and normalization",
+        "optional Haar crops",
+        "saved sequences/masks/metadata",
+        "HTML reports",
+        "CLI demo"
+      ],
+      "blockers": []
+    },
+    {
+      "phase": 2,
+      "status": "blocked",
+      "completed_features": [
+        "annotation/provenance ingestion",
+        "label/path/video/duplicate validation",
+        "connected source/identity/duplicate grouping",
+        "deterministic train/validation/test splits",
+        "class and split audits",
+        "prepared tensor integrity",
+        "synthetic sample workflow"
+      ],
+      "blockers": [
+        "No legitimate acquired annotated research dataset",
+        "Real-video face crop quality not verified"
+      ]
+    },
+    {
+      "phase": 3,
+      "status": "blocked",
+      "completed_features": [
+        "trainable conventional FrameCNN",
+        "masked video logit averaging",
+        "CPU AdamW/BCE training",
+        "train-only class weighting",
+        "validation loss early stopping and checkpoint selection",
+        "atomic actual-weight checkpoint saving/loading",
+        "training histories and loss curve",
+        "video metrics/class-wise error analysis",
+        "checkpoint-gated single-video scoring",
+        "actual fixture optimization and inference verification"
+      ],
+      "blockers": [
+        "No research-trained checkpoint or legitimate deepfake evaluation/inference without verified research data"
+      ]
+    },
+    {
+      "phase": 4,
+      "status": "not_started",
+      "completed_features": [],
+      "blockers": [
+        "Exact reference architecture/PDF and DF3 alias unverified",
+        "Later phase requires user review authorization"
+      ]
+    },
+    {
+      "phase": 5,
+      "status": "not_started",
+      "completed_features": [],
+      "blockers": [
+        "Full research robustness/Grad-CAM/comparison not implemented",
+        "Later phase requires user review authorization"
+      ]
+    },
+    {
+      "phase": 6,
+      "status": "in_progress",
+      "completed_features": [
+        "six-section Streamlit dashboard",
+        "video upload and actual validation/metadata/preview",
+        "button-driven existing preprocessing",
+        "chronological frame gallery and saved tensor metadata",
+        "unique per-session analysis workspaces",
+        "self-contained downloadable HTML/JSON/Markdown reports",
+        "CNN architecture summary",
+        "registered checkpoint compatibility/provenance checks",
+        "research inference entry point gated by matching verified bundle",
+        "separate actual optimized fixture CNN execution",
+        "current/planned research architecture visualization",
+        "training prerequisites and existing CPU CLI integration",
+        "real-browser upload/analyze/inspect/download/model/error/isolation verification"
+      ],
+      "blockers": [
+        "No verified research dataset or compatible research-trained checkpoint",
+        "Grad-CAM and temporal research model are not implemented",
+        "Final empirical research report cannot be produced without completed legitimate experiments"
+      ]
+    }
+  ],
+  "tests": {
+    "baseline": {
+      "command": ".venv/bin/python -m pytest -q",
+      "passed": 17,
+      "failed": 0
+    },
+    "extended": {
+      "command": ".venv/bin/python -m pytest -q",
+      "passed": 45,
+      "failed": 0
+    },
+    "independent_environment": {
+      "command": "env -u PYTHONPATH .venv-review/bin/python -m pytest -q",
+      "passed": 45,
+      "failed": 0
+    },
+    "dependency_check": "passed",
+    "compileall": "passed",
+    "wheel_build": "passed",
+    "blocked_tests": [
+      "legitimate annotated dataset acceptance",
+      "research smoke training",
+      "legitimate-video inference",
+      "CUDA execution"
+    ],
+    "prototype_suite": {
+      "command": "env -u PYTHONPATH .venv-review/bin/python -m pytest -q",
+      "passed": 60,
+      "failed": 0,
+      "previous_suite_passed_before_changes": 45
+    },
+    "real_browser": {
+      "status": "passed",
+      "browser": "Chrome headless via Playwright",
+      "checks": [
+        "application startup",
+        "six-page navigation",
+        "actual video upload",
+        "actual metadata",
+        "Analyze button preprocessing",
+        "16 chronological frames and tensor",
+        "self-contained report download",
+        "no rerender reprocessing",
+        "actual optimized fixture CNN execution",
+        "research/prototype separation",
+        "cross-session isolation",
+        "invalid upload handled"
+      ],
+      "evidence": "outputs/prototype-browser-verification/verification.json",
+      "research_inference_test": "blocked: no legitimate research checkpoint"
+    }
+  },
+  "generated_artifacts": [
+    "outputs/phase1-review-final/prepared/report.html",
+    "outputs/review-checkpoint-ready/report.md",
+    "outputs/review-checkpoint-ready/verification.json",
+    "outputs/review-checkpoint-ready/sample/annotations.csv",
+    "outputs/review-checkpoint-ready/sample/provenance.json",
+    "outputs/review-checkpoint-ready/dataset/manifest.csv",
+    "outputs/review-checkpoint-ready/dataset/quality_report.json",
+    "outputs/review-checkpoint-ready/dataset/splits/train.csv",
+    "outputs/review-checkpoint-ready/dataset/splits/validation.csv",
+    "outputs/review-checkpoint-ready/dataset/splits/test.csv",
+    "outputs/review-checkpoint-ready/training/checkpoints/best.pt",
+    "outputs/review-checkpoint-ready/training/history.csv",
+    "outputs/review-checkpoint-ready/training/training_curves.svg",
+    "outputs/review-checkpoint-ready/evaluation/metrics.json",
+    "outputs/review-checkpoint-ready/evaluation/predictions.csv",
+    "outputs/review-checkpoint-ready/fixture-score/prediction.json",
+    "outputs/review-checkpoint-ready/fixture-score/report.html",
+    "outputs/prototype-browser-verification/verification.json",
+    "outputs/prototype-browser-verification/overview.png",
+    "outputs/prototype-browser-verification/extracted-frames.png",
+    "outputs/web/b8fe434b533246a88a225f34074d80cb/analysis-174f26ce51dd49d5ab1fdeccf1441589/analysis_report.json",
+    "outputs/web/b8fe434b533246a88a225f34074d80cb/fixture-a005b588319e48dcbca8cbae0824262e/analysis_report.json",
+    "outputs/web/b357f788d0654ab8a8009ca83241424a/analysis-7fb7df36b1784788906ee7279babd2c0/analysis_report.json",
+    "outputs/web/b357f788d0654ab8a8009ca83241424a/fixture-b15c5eb135614430805a5100e7e19304/analysis_report.json",
+    "docs/PROTOTYPE_VERIFICATION.json"
+  ],
+  "research_results": {
+    "trained_on_legitimate_data": false,
+    "research_checkpoint_available": false,
+    "deepfake_metrics_measured": false,
+    "published_findings_claimed_as_ours": false
+  },
+  "research_architecture": "Dense-Swish-CNN + Bi-LSTM (planned, preserved)",
+  "base_paper": {
+    "title": "A Novel Dense-Swish-CNN With Bi-LSTM Framework for Image Deepfake Detection",
+    "authors": [
+      "B. C. Soundarya",
+      "H. L. Gururaj"
+    ],
+    "journal": "IEEE Access",
+    "volume": 13,
+    "pages": "89641\u201389653",
+    "year": 2025,
+    "doi": "10.1109/ACCESS.2025.3570761",
+    "source": "Original master plan section 6.3/reference [3]",
+    "publisher_verified": false,
+    "DF3_alias_verified": false
+  },
+  "next_action": "Demonstrate the working interface, then supply approved annotated videos to train a research baseline and enable research inference",
+  "prototype": {
+    "entrypoint": "app.py",
+    "launch_command": "bash scripts/launch-prototype.sh",
+    "local_url": "http://127.0.0.1:8501",
+    "operating_modes": [
+      "Prototype demonstration",
+      "Research inference (conditional)"
+    ],
+    "research_mode_enabled": false,
+    "output_root": "outputs/web",
+    "guide": "docs/PROTOTYPE_GUIDE.md"
+  }
+}

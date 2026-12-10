@@ -1,0 +1,5 @@
+# Install after requirements-review-cpu.txt and requirements-prototype.txt.
+# Keep torchvision paired with the existing Torch 2.5.1 CPU build.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torchvision==0.20.1+cpu
+Pillow==11.3.0

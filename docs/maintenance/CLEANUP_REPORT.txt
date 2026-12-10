@@ -1,0 +1,103 @@
+DeepTrace repository cleanup — 2026-11-02
+
+Backup: /home/om/Downloads/deeptrace-maintenance-20261102-131306/backup
+Quarantine: /home/om/Downloads/deeptrace-maintenance-20261102-131306/quarantine
+Full backup includes Git, dirty/untracked work, ignored research assets and both
+environments. Regular file sizes and symlink targets were verified before cleanup.
+Original protected asset SHA-256 hashes were checked after cleanup. All original
+files are identical except README.md, deleted caches and externally retained backups.
+No Git commits, resets, cleans or history rewrites were performed.
+
+BEFORE / AFTER STRUCTURE
+See STRUCTURE_BEFORE.txt, STRUCTURE_AFTER.txt and compressed complete project
+inventories. Full original environment/Git inventory is outside the project.
+Existing runtime paths remain stable. Added src/deeptrace/image/ as a reserved
+namespace without a detector. Added directory/dependency/maintenance documentation.
+Updated README installation, execution, command references and current limits.
+
+REMOVED
+7 regenerable cache directories; 407,305 bytes of regular files.
+  .pytest_cache — Regenerable interpreter/test cache
+  __pycache__ — Regenerable interpreter/test cache
+  tests/__pycache__ — Regenerable interpreter/test cache
+  src/deeptrace/__pycache__ — Regenerable interpreter/test cache
+  src/deeptrace/data/__pycache__ — Regenerable interpreter/test cache
+  src/deeptrace/models/__pycache__ — Regenerable interpreter/test cache
+  scripts/__pycache__ — Regenerable interpreter/test cache
+
+QUARANTINED (NOT DELETED)
+  src/deeptrace/dashboard.py.save -> /home/om/Downloads/deeptrace-maintenance-20261102-131306/quarantine/src/deeptrace/dashboard.py.save
+  src/deeptrace/dashboard.py.before-recovery -> /home/om/Downloads/deeptrace-maintenance-20261102-131306/quarantine/src/deeptrace/dashboard.py.before-recovery
+  src/deeptrace/dashboard.py.simplified-backup -> /home/om/Downloads/deeptrace-maintenance-20261102-131306/quarantine/src/deeptrace/dashboard.py.simplified-backup
+  src/deeptrace/pipeline.py.bak -> /home/om/Downloads/deeptrace-maintenance-20261102-131306/quarantine/src/deeptrace/pipeline.py.bak
+72,325 bytes quarantined. No existing asset/module was renamed.
+Per-file deletions and quarantine reasons: changes.json.
+
+PRESERVED
+All 9 checkpoints (CHECKPOINTS.txt), 3 model architectures, video preprocessing,
+inference, Grad-CAM, Streamlit, configs, tests, dataset records and experiment outputs.
+All outputs/ subdirectories, including failed/rejected runs, browser/session evidence,
+fixture artifacts and duplicate letterbox preparations, remain unchanged.
+All root recordings, PDF, research documents and original-document snapshots remain.
+Data folders: research-mesonet, sdfvd2
+Experiment/output folders: audit-review-20261009, cli-fixture-dataset, cli-fixture-evaluation, cli-fixture-media, cli-fixture-score, cli-fixture-training, my-review, package-check, package-check-ready, phase1-demo, phase1-review-final, predict-test, prototype-browser-verification, review-checkpoint-20261009, review-checkpoint-final, review-checkpoint-ready, sdfvd2-baseline-run, sdfvd2-fullframe-pilot, sdfvd2-hybrid-letterbox-evaluation, sdfvd2-hybrid-letterbox-run, sdfvd2-hybrid-original-test-comparison, sdfvd2-hybrid-pilot, sdfvd2-hybrid-test-evaluation, sdfvd2-letterbox-pilot, sdfvd2-letterbox-pilot-20261030-031851, sdfvd2-pilot, sdfvd2-test-evaluation, test-face, trained-meso4, web
+
+Duplicate files are grouped by SHA-256 in duplicates.json.gz. They are retained
+because content equality does not establish that separate experiment context is
+disposable. No archives/build artifacts or temporary logs were confirmed disposable.
+Four source recovery files had no consumers in code/config/docs and were quarantined.
+No working source module, script, architecture or dependency was rewritten/removed.
+NumPy/OpenCV/Torch/UI dependencies have active consumers; transitive lock pins and
+optional browser dependencies are retained. No package upgrade was performed.
+Both environments have documented consumers and remain ignored. Recreation: README
+and docs/DEPENDENCIES.md. No unnecessary environment was conclusively established.
+
+VERIFICATION COMPARISON
+Automated suite: BEFORE 69 passed in 30.99s; AFTER 69 passed in 39.62s.
+Same suite/command; timings differ and are not a performance measurement.
+Tests include UI AppTest page navigation/upload behavior, preprocessing, fixture
+training/evaluation/inference, model forward/backward and Grad-CAM checks.
+Imports, all 9 checkpoint loads, CLI help, Streamlit server HTTP health and pip check
+pass before/after. Meso4 inference + Grad-CAM on the original phone recording returns
+exactly equal results (score 0.010499647818505764; 2 valid frames). No prediction
+correctness or dataset accuracy claim follows from this smoke check.
+Synthetic preprocessing returns 16 frames, shape [16,3,224,224], before/after.
+Eight frozen output bundles pass metadata integrity and sequence-path existence.
+Training JSON configs validate. Existing baseline and hybrid validation evaluation
+commands execute successfully with frozen bundles, without research retraining.
+Deep tensor checks pass for seven output bundles; the eighth has a pre-existing
+integrity issue described below. See extended-results.json.
+git diff --check passes. All prior implementation changes remain untouched.
+Fresh network installation, CUDA and live manual browser interaction were not tested.
+Streamlit startup plus existing AppTest coverage were checked; browser evidence
+already in outputs/ was preserved, not rerun or represented as new evidence.
+
+REMAINING PRE-EXISTING ISSUES
+1. data/research-mesonet metadata references 6 missing tensors and placeholder-looking
+   CSV hashes. Preserved as evidence; not ready for training/evaluation. The registry
+   metadata checks can still accept it: metadata validation is weaker than full
+   dataset validation. Its provenance/training claims need independent review.
+2. outputs/review-checkpoint-20261009/dataset contains prepared artifact checksum
+   mismatches. Reproduced with the complete pre-cleanup backup and current files;
+   identical failures, so not caused by cleanup. See preexisting-tensor-issues.json.
+3. Historical status/docs contradict newer implementation (hybrid weights and
+   explainability exist). README now identifies these as historical records.
+4. Low face coverage on the local phone recording, uncalibrated scores and research
+   provenance/empirical validation remain research issues; no behavior was changed.
+
+INSTALL / EXECUTION
+See README.md for Ubuntu CPU/UI installation, video commands and training/evaluation
+templates. Launch: bash scripts/launch-prototype.sh
+Tests: env -u PYTHONPATH PYTHONDONTWRITEBYTECODE=1 .venv-review/bin/python -m pytest -q -p no:cacheprovider
+Image detection is reserved only; no image model was implemented.
+
+SIZE ACCOUNTING
+Sizes below sum regular file bytes, excluding symlink targets; directories/filesystem
+allocation differ. Full environments, Git, research outputs and assets are included.
+Backup and new verification outputs are external and consume additional disk space.
+Space reduction is intentionally modest: no research evidence or environment was
+confirmed disposable. Large savings would require a separate evidence-backed review.
+Before: 3,199,109,957 bytes (2.979403 GiB)
+After:  3,199,082,692 bytes (2.979378 GiB)
+Net reduction: 27,265 bytes
+External backup and verification directory: /home/om/Downloads/deeptrace-maintenance-20261102-131306

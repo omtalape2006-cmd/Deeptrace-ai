@@ -1,0 +1,3 @@
+-r requirements-review-cpu.txt
+-r requirements-prototype.txt
+-r requirements-image.txt

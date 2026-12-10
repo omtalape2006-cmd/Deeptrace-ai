@@ -1,0 +1,17 @@
+{
+  "suite": {
+    "command": "env -u PYTHONPATH .venv-review/bin/python -m pytest -q",
+    "passed": 60,
+    "failed": 0,
+    "seconds": 34.74
+  },
+  "dependencies": "pip check: No broken requirements found",
+  "server_health": 200,
+  "preservation": {
+    "existing_source_tests_master_checked": 20,
+    "modified": []
+  },
+  "browser_evidence": "outputs/prototype-browser-verification/verification.json",
+  "dependency_repair": "PyArrow 19.0.1 pinned for existing NumPy 1.26.4; all six pages verified after repair",
+  "research_inference": "blocked: no legitimate labeled research data/checkpoint"
+}

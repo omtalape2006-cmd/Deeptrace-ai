@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deeptrace-ai"
+version = "0.1.0"
+description = "DeepTrace AI video preprocessing, dataset integrity and CNN baseline research prototype"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<2", "opencv-python>=4.6,<5"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7,<9"]
+ml = ["torch==2.5.1"]
+ui = ["streamlit==1.41.1", "graphviz==0.20.3", "pyarrow==19.0.1"]
+browser-test = ["playwright==1.49.1"]
+image = ["torch==2.5.1", "torchvision==0.20.1", "Pillow==11.3.0"]
+
+[project.scripts]
+deeptrace = "deeptrace.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+deeptrace = ["studio.css"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

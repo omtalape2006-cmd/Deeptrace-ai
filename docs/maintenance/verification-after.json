@@ -1,0 +1,234 @@
+{
+  "imports": {
+    "status": "passed",
+    "detail": [
+      "cli",
+      "dashboard",
+      "pipeline",
+      "prototype",
+      "training",
+      "explain",
+      "data.manifest",
+      "data.dataset",
+      "models.baseline",
+      "models.mesonet",
+      "models.hybrid"
+    ]
+  },
+  "outputs/cli-fixture-training/checkpoints/best.pt": {
+    "status": "passed",
+    "detail": {
+      "architecture": "frame_cnn_v1",
+      "kind": "synthetic_software_test",
+      "parameters": 6065
+    }
+  },
+  "outputs/my-review/training/checkpoints/best.pt": {
+    "status": "passed",
+    "detail": {
+      "architecture": "frame_cnn_v1",
+      "kind": "synthetic_software_test",
+      "parameters": 6065
+    }
+  },
+  "outputs/review-checkpoint-20261009/training/checkpoints/best.pt": {
+    "status": "passed",
+    "detail": {
+      "architecture": "frame_cnn_v1",
+      "kind": "synthetic_software_test",
+      "parameters": 6065
+    }
+  },
+  "outputs/review-checkpoint-final/training/checkpoints/best.pt": {
+    "status": "passed",
+    "detail": {
+      "architecture": "frame_cnn_v1",
+      "kind": "synthetic_software_test",
+      "parameters": 6065
+    }
+  },
+  "outputs/review-checkpoint-ready/training/checkpoints/best.pt": {
+    "status": "passed",
+    "detail": {
+      "architecture": "frame_cnn_v1",
+      "kind": "synthetic_software_test",
+      "parameters": 6065
+    }
+  },
+  "outputs/sdfvd2-baseline-run/checkpoints/best.pt": {
+    "status": "passed",
+    "detail": {
+      "architecture": "frame_cnn_v1",
+      "kind": "research",
+      "parameters": 6065
+    }
+  },
+  "outputs/sdfvd2-hybrid-letterbox-run/checkpoints/best.pt": {
+    "status": "passed",
+    "detail": {
+      "architecture": "dense_swish_bilstm_v1",
+      "kind": "research",
+      "parameters": 33073
+    }
+  },
+  "outputs/sdfvd2-hybrid-pilot/checkpoints/best.pt": {
+    "status": "passed",
+    "detail": {
+      "architecture": "dense_swish_bilstm_v1",
+      "kind": "research",
+      "parameters": 33073
+    }
+  },
+  "outputs/trained-meso4/checkpoints/best.pt": {
+    "status": "passed",
+    "detail": {
+      "architecture": "meso4",
+      "kind": "research",
+      "parameters": 27898
+    }
+  },
+  "data/research-mesonet/bundle.json": {
+    "status": "failed",
+    "detail": "Missing prepared sequences: ['/home/om/Downloads/deeptrace/data/research-mesonet/prepared/ff_real_train/sequence.npz', '/home/om/Downloads/deeptrace/data/research-mesonet/prepared/ff_df_train/sequence.npz', '/home/om/Downloads/deeptrace/data/research-mesonet/prepared/ff_real_val/sequence.npz', '/home/om/Downloads/deeptrace/data/research-mesonet/prepared/ff_df_val/sequence.npz', '/home/om/Downloads/deeptrace/data/research-mesonet/prepared/ff_real_test/sequence.npz', '/home/om/Downloads/deeptrace/data/research-mesonet/prepared/ff_df_test/sequence.npz']"
+  },
+  "outputs/cli-fixture-dataset/bundle.json": {
+    "status": "passed",
+    "detail": {
+      "bundle_id": "4f74474ae419328c446bb758b06106c7fbc967739f9fa62be0bab051c14ad0f9",
+      "sequences": 18
+    }
+  },
+  "outputs/my-review/dataset/bundle.json": {
+    "status": "passed",
+    "detail": {
+      "bundle_id": "4f74474ae419328c446bb758b06106c7fbc967739f9fa62be0bab051c14ad0f9",
+      "sequences": 18
+    }
+  },
+  "outputs/review-checkpoint-20261009/dataset/bundle.json": {
+    "status": "passed",
+    "detail": {
+      "bundle_id": "e6d07e0f3d2fe7dbfeb64dfa4cac5104f303cdb42c2e8175c25fb817750bdec4",
+      "sequences": 18
+    }
+  },
+  "outputs/review-checkpoint-final/dataset/bundle.json": {
+    "status": "passed",
+    "detail": {
+      "bundle_id": "4f74474ae419328c446bb758b06106c7fbc967739f9fa62be0bab051c14ad0f9",
+      "sequences": 18
+    }
+  },
+  "outputs/review-checkpoint-ready/dataset/bundle.json": {
+    "status": "passed",
+    "detail": {
+      "bundle_id": "4f74474ae419328c446bb758b06106c7fbc967739f9fa62be0bab051c14ad0f9",
+      "sequences": 18
+    }
+  },
+  "outputs/sdfvd2-fullframe-pilot/bundle.json": {
+    "status": "passed",
+    "detail": {
+      "bundle_id": "4ca1ac3264ba21aa63dbb9aefb01c95cdca2abcd7b8939b0f68bb7f50d1d30da",
+      "sequences": 106
+    }
+  },
+  "outputs/sdfvd2-letterbox-pilot/bundle.json": {
+    "status": "passed",
+    "detail": {
+      "bundle_id": "6e024707acb8d53c5154eff584efd809e9bf5825733af78c5cf606bf647cf019",
+      "sequences": 106
+    }
+  },
+  "outputs/sdfvd2-letterbox-pilot-20261030-031851/bundle.json": {
+    "status": "passed",
+    "detail": {
+      "bundle_id": "6e024707acb8d53c5154eff584efd809e9bf5825733af78c5cf606bf647cf019",
+      "sequences": 106
+    }
+  },
+  "train-help": {
+    "status": "passed",
+    "detail": "CLI parser OK; no research training launched"
+  },
+  "evaluate-help": {
+    "status": "passed",
+    "detail": "CLI parser OK; no research training launched"
+  },
+  "predict-help": {
+    "status": "passed",
+    "detail": "CLI parser OK; no research training launched"
+  },
+  "prepare-help": {
+    "status": "passed",
+    "detail": "CLI parser OK; no research training launched"
+  },
+  "dataset-help": {
+    "status": "passed",
+    "detail": "CLI parser OK; no research training launched"
+  },
+  "explain-help": {
+    "status": "passed",
+    "detail": "CLI parser OK; no research training launched"
+  },
+  "video-preprocessing": {
+    "status": "passed",
+    "detail": {
+      "status": "demo_complete",
+      "fixture": "synthetic, no real/fake labels",
+      "valid_frames": 16,
+      "tensor_shape": [
+        16,
+        3,
+        224,
+        224
+      ],
+      "report": "/home/om/Downloads/deeptrace-maintenance-20261102-131306/verification-after/demo/prepared/report.html",
+      "prediction": null
+    }
+  },
+  "meso-video-inference": {
+    "status": "passed",
+    "detail": {
+      "status": "predicted",
+      "kind": "research",
+      "architecture": "meso4",
+      "class": "real",
+      "score": 0.010499647818505764,
+      "threshold": 0.5,
+      "score_meaning": "sigmoid model output for fake; uncalibrated",
+      "checkpoint_sha256": "08422d5f45bfff76128c66cc3c0531ac74b1efd7316a01e0a0a6c4f88cd19fa4",
+      "source_sha256": "a22fefb4bb3492383a7b3372c66732c54ece03bad09c0df399b99828462c785e",
+      "valid_frames": 2,
+      "explanation": {
+        "method": "Grad-CAM",
+        "target": "video-level fake logit",
+        "layer": "Conv2d",
+        "logit": -4.545858383178711,
+        "frames": [
+          {
+            "image": "gradcam_00.png",
+            "valid_frame_position": 0,
+            "frame_index": 25,
+            "importance": 1.0
+          },
+          {
+            "image": "gradcam_01.png",
+            "valid_frame_position": 1,
+            "frame_index": 75,
+            "importance": 0.7399564385414124
+          }
+        ],
+        "caveat": "Heatmaps show where the model's gradient signal is concentrated; they are not proof of manipulation location."
+      }
+    }
+  },
+  "streamlit-health": {
+    "status": "passed",
+    "detail": "ok"
+  },
+  "dependencies": {
+    "status": "passed",
+    "detail": "No broken requirements found."
+  }
+}

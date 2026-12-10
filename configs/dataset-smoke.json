@@ -1,0 +1,5 @@
+{
+  "seed": 42,
+  "split_ratios": [0.6, 0.2, 0.2],
+  "preprocessing": {"frame_count": 4, "image_size": 32, "mode": "full-frame", "min_valid_frames": 1}
+}

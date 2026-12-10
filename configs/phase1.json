@@ -1,0 +1,12 @@
+{
+  "frame_count": 16,
+  "image_size": 224,
+  "mode": "full-frame",
+  "min_valid_frames": 1,
+  "max_file_mb": 100,
+  "max_duration_s": 300,
+  "max_decoded_frames": 18000,
+  "max_pixels": 8294400,
+  "timeout_s": 60,
+  "crop_margin": 0.15
+}
